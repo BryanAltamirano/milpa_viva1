@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Carpetas que el FileProvider puede compartir: el PDF del reporte (caché) y las fotos de evidencias. -->
+    <cache-path name="reportes" path="reportes/" />
+    <files-path name="evidencias" path="evidencias/" />
+</paths>

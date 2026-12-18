@@ -1,0 +1,439 @@
+[
+    {
+        "nombre": "Ruta Remembranzas Zapatistas",
+        "espacio": "Museo Ex Cuartel Zapatista y Quinta Axayopa",
+        "contacto": "55 4477 5960",
+        "estado": "activa",
+        "notas": "Duración aproximada: 3 horas.",
+        "pueblos": [
+            "oztotepec"
+        ],
+        "ubicacion": "Calle Gólgota s\/n y Av. Fabián Flores s\/n",
+        "dias": "Quinta Axayopa: lunes a sábado (domingo con previo aviso). Museo: lunes a viernes",
+        "horario": "Quinta Axayopa 8:00 a 20:00; Museo 10:00 a 15:00",
+        "costo": "Quinta Axayopa $10; Museo: consultar",
+        "descripcion": "Explicación de la iglesia de Chalmita, recorrido guiado en el Museo Ex Cuartel Zapatista, explicación de los murales y recorrido guiado en la Quinta Axayopa.",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta Ecológica",
+        "espacio": "CEAT (Centro de Educación Ambiental Tepenáhuac)",
+        "contacto": "55 6839 7516",
+        "estado": "activa",
+        "notas": "Marcar después de las 6:00.",
+        "pueblos": [
+            "tepenahuac"
+        ],
+        "ubicacion": "Ejidos de San Juan Tepenáhuac",
+        "dias": "Lunes a viernes; fines de semana agendando con anticipación",
+        "horario": "10:00 a 14:00",
+        "costo": "Acceso general $30",
+        "descripcion": "Recorrido guiado de 30 minutos, plática sobre el cuidado del medio ambiente y el captador de agua, y juegos al aire libre.",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta Vive, siente y ama el oro verde",
+        "espacio": "Nopalera (Paraje \"Tepehualli\")",
+        "contacto": "55 5190 4606",
+        "estado": "activa",
+        "notas": "",
+        "pueblos": [
+            "tlacoyucan"
+        ],
+        "ubicacion": "Paraje \"Tepehualli\"",
+        "dias": "Sábados y domingos",
+        "horario": "8:00 a 16:00",
+        "costo": "Cuota de recuperación voluntaria",
+        "descripcion": "Recorrido por los extensos cultivos de nopal, el motor agrícola de Milpa Alta.",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta Ecoturística",
+        "espacio": "La Gran Palapa",
+        "contacto": "55 9104 7163",
+        "estado": "activa",
+        "notas": "Desayuno para grupos mínimos de 15 personas, con pago de anticipo.",
+        "pueblos": [],
+        "ubicacion": "Km 28.5 de la carretera Xochimilco-Oaxtepec",
+        "dias": "Viernes, sábados y domingos (agendar con 2 días de anticipación)",
+        "horario": "11:00 a 14:00",
+        "costo": "Acceso $50",
+        "descripcion": "Actividades al aire libre y contacto directo con la naturaleza.",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta Colorea tu vida naturalmente",
+        "espacio": "Jardín Alondra",
+        "contacto": "55 3500 5846",
+        "estado": "activa",
+        "notas": "",
+        "pueblos": [
+            "miacatlan"
+        ],
+        "ubicacion": "Av. Santa Ana 26, San Jerónimo Miacatlán",
+        "dias": "Sábados y domingos (agendar con 3 días de anticipación)",
+        "horario": "8:00 a 18:00",
+        "costo": "Entrada sin alimentos $50; paquetes con alimentos de $160 a $200; paquete niños $35 (solo grupos)",
+        "descripcion": "Descubre los colores naturales de la región.",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta Campo Alegre",
+        "espacio": "Campo Alegre (Ixtlahua Pakki)",
+        "contacto": "55 8495 9996",
+        "estado": "activa",
+        "notas": "Uso de tlecuil: leña $50.",
+        "pueblos": [
+            "cuauhtenco"
+        ],
+        "ubicacion": "Camino al Tulmiac, San Salvador Cuauhtenco",
+        "dias": "Consultar",
+        "horario": "10:00 a 14:00",
+        "costo": "Acceso $50; actividades en caballo o bicicleta $250 por hora",
+        "descripcion": "Espacio rodeado de naturaleza con vista panorámica de la CDMX: senderismo, paseo a caballo, campismo y recorrido por sembradíos de manzana y árboles de navidad.",
+        "sitios": [
+            "Edificio Morelos",
+            "Mercado Benito Juárez",
+            "Casa del Adulto Mayor",
+            "Museo Regional \"Altepepialcalli\"",
+            "Volcán Teuhtli",
+            "Carretera Xochimilco-Oaxtepec",
+            "San Pedro Atocpan",
+            "San Pablo Oztotepec",
+            "Paseo Escultórico"
+        ]
+    },
+    {
+        "nombre": "Ruta Diversión e Integración Familiar",
+        "espacio": "La Cabaña",
+        "contacto": "55 6523 1590",
+        "estado": "activa",
+        "notas": "No se permiten alimentos ni bebidas externos.",
+        "pueblos": [
+            "oztotepec"
+        ],
+        "ubicacion": "Prolongación Guerrero Sur 500, San Pablo Oztotepec",
+        "dias": "Sábados y domingos (agendar con 3 días de anticipación)",
+        "horario": "9:00 a 18:00",
+        "costo": "Entrada libre; consumo dentro del establecimiento",
+        "descripcion": "Espacio para convivir en familia al aire libre.",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta Baño de Bosque",
+        "espacio": "Ejido de San Juan Tepenáhuac",
+        "contacto": "55 7453 1370",
+        "estado": "activa",
+        "notas": "Grupos de 12 a 30 personas. Se recomienda llevar tapete, bebida y lunch.",
+        "pueblos": [
+            "tepenahuac"
+        ],
+        "ubicacion": "Ejido de San Juan Tepenáhuac",
+        "dias": "Sábados y domingos",
+        "horario": "10:00 a 14:00",
+        "costo": "Acceso $100",
+        "descripcion": "Conexión con la naturaleza a través de un baño de bosque, senderismo, relatos de la región y un snack.",
+        "sitios": [
+            "Edificio Morelos",
+            "Mercado Benito Juárez",
+            "Casa del Adulto Mayor",
+            "Museo Regional \"Altepepialcalli\"",
+            "Paseo Escultórico"
+        ]
+    },
+    {
+        "nombre": "Ruta del Mole",
+        "espacio": "Restaurante \"La Ruta del Sabor San Pedro Atocpan\"",
+        "contacto": "55 6453 9535",
+        "estado": "activa",
+        "notas": "Quien consume alimentos tiene la vivencia de la molienda del mole sin costo extra.",
+        "pueblos": [
+            "atocpan"
+        ],
+        "ubicacion": "San Pedro Atocpan",
+        "dias": "Viernes, sábados y domingos",
+        "horario": "10:00 a 14:00",
+        "costo": "Mole verde o rojo $170; menú tradicional $230; enchiladas de mole $200 (sin bebidas). Solo la vivencia de la molienda: $40",
+        "descripcion": "Prueba el mole tradicional y vive la molienda del mole.",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta de Medicina Tradicional",
+        "espacio": "El Arcángel de la Salud",
+        "contacto": "55 5844 4882",
+        "estado": "activa",
+        "notas": "",
+        "pueblos": [
+            "tlacoyucan"
+        ],
+        "ubicacion": "Av. Las Cruces S\/N, San Lorenzo Tlacoyucan",
+        "dias": "Todos los días (agendar con 3 días de anticipación)",
+        "horario": "10:00 a 14:00",
+        "costo": "Entrada general $30; temazcal $30; ambas visitas $50 (descuento con INAPAM)",
+        "descripcion": "Plantas medicinales, frutales y de ornato, y 2 temazcales (30 y 6 personas). Recorrido guiado y propiedades medicinales de cada planta.",
+        "sitios": [
+            "Edificio Morelos",
+            "Mercado Benito Juárez",
+            "Volcán Teuhtli",
+            "Iglesia de San Lorenzo Mártir"
+        ]
+    },
+    {
+        "nombre": "Ruta La Casa del Abuelo",
+        "espacio": "La Casa del Abuelo Beto",
+        "contacto": "55 3493 5168",
+        "estado": "activa",
+        "notas": "",
+        "pueblos": [
+            "tlacoyucan"
+        ],
+        "ubicacion": "Paraje \"Tepehualli\" Km. 24, San Lorenzo Tlacoyucan",
+        "dias": "Todos los días (agendar con 2 días de anticipación; con comida, 4 días)",
+        "horario": "10:00 a 14:00",
+        "costo": "Cuota de acceso voluntaria; comida por petición con 50% de anticipo",
+        "descripcion": "Caminata entre árboles frutales y plantas medicinales con vista panorámica de la CDMX y degustación de comida típica.",
+        "sitios": [
+            "Edificio Morelos",
+            "Mercado Benito Juárez",
+            "Volcán Teuhtli",
+            "Carretera Xochimilco-Oaxtepec"
+        ]
+    },
+    {
+        "nombre": "Ruta Bebida de los Dioses",
+        "espacio": "Pulques Los Fernando's",
+        "contacto": "55 7200 2486",
+        "estado": "por_activar",
+        "notas": "",
+        "pueblos": [
+            "tlacotenco"
+        ],
+        "ubicacion": "Paraje Acazoltitla \/ Francisco Villa #1, Santa Ana Tlacotenco",
+        "dias": "Todos los días excepto viernes (agendar con 8 días de anticipación)",
+        "horario": "10:00 a 14:00",
+        "costo": "Entrada general $50; comida opcional",
+        "descripcion": "Conoce el proceso tradicional del pulque y otras bebidas ancestrales.",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta 11:11",
+        "espacio": "11:11",
+        "contacto": "55 2696 2219",
+        "estado": "activa",
+        "notas": "Grupos mínimo de 30 personas. El pago del desayuno o almuerzo es por persona y por anticipado.",
+        "pueblos": [
+            "miacatlan"
+        ],
+        "ubicacion": "Niños Héroes 15, San Jerónimo Miacatlán (paraje Caxtiloco), CP 12600",
+        "dias": "Con previa reservación",
+        "horario": "Con previa reservación",
+        "costo": "Acceso $100; desayuno o almuerzo $300 por persona (incluye plática y música ambiental)",
+        "descripcion": "Café, restaurante y jardín con 4 espacios: karaoke\/restaurante \"Viva Zapata\", salón lounge \"Jazz café\", salón de usos múltiples y más.",
+        "sitios": [
+            "Edificio Morelos",
+            "Mercado Benito Juárez",
+            "Casa del Adulto Mayor",
+            "Museo Regional \"Altepepialcalli\"",
+            "Paseo Escultórico"
+        ]
+    },
+    {
+        "nombre": "Ruta del Maíz",
+        "espacio": "Ruta del Maíz",
+        "contacto": "55 3923 0932",
+        "estado": "activa",
+        "notas": "Grupos de 10 personas o más, con 50% de anticipo. En julio, agosto y septiembre hay menú de temporada.",
+        "pueblos": [
+            "tlacotenco"
+        ],
+        "ubicacion": "Callejón Corregidora 8C, Santa Ana Tlacotenco, CP 12920",
+        "dias": "Todos los días (agendar con 3 días de anticipación)",
+        "horario": "9:00 a 13:00",
+        "costo": "$350 por persona (precio especial vía Subdirección de Turismo: $200); menús con costo extra de $240 a $390",
+        "descripcion": "Tipos de maíz y sus usos: proceso del nixtamal, tortillas a mano y degustación de sopes y tamales.",
+        "sitios": [
+            "Edificio Morelos",
+            "Mercado Benito Juárez",
+            "Volcán Teuhtli"
+        ]
+    },
+    {
+        "nombre": "Ruta Tres Magueyes",
+        "espacio": "Quinta El Mirador",
+        "contacto": "55 8560 7877",
+        "estado": "por_activar",
+        "notas": "El paquete VIP puede incluir talleres (conciencia ambiental, hidroponía, fertilización natural, alimento ancestral, adopta un árbol), degustaciones de mezcal, pulque y tequila, paseo a caballo y pintura en lienzo.",
+        "pueblos": [
+            "xicomulco"
+        ],
+        "ubicacion": "Carretera a San Bartolomé Xicomulco, Km 1.5",
+        "dias": "Jueves, viernes y fines de semana (agendar con 5 días de anticipación)",
+        "horario": "9:00 a 19:00",
+        "costo": "Paquete básico $250; paquete VIP $350",
+        "descripcion": "Parque ecoturístico con restaurante, cabañas, áreas de acampado y zona de masajes.",
+        "sitios": [
+            "Edificio Morelos",
+            "Mercado Benito Juárez",
+            "Paseo Escultórico",
+            "San Pedro Atocpan"
+        ]
+    },
+    {
+        "nombre": "Ruta Holística",
+        "espacio": "Starlook Coffee",
+        "contacto": "55 4028 5426",
+        "estado": "activa",
+        "notas": "Mínimo 5 personas para agendar.",
+        "pueblos": [
+            "villa milpa alta"
+        ],
+        "ubicacion": "Av. Toluca Sur 21, Barrio La Concha, Villa Milpa Alta",
+        "dias": "Todos los días excepto lunes (agendar con 1 día de anticipación)",
+        "horario": "Consultar",
+        "costo": "Acceso general $280; adultos mayores con INAPAM $250",
+        "descripcion": "Espacio de convivencia temática inspirado en la corriente budista: bienvenida holística, medicina alternativa con plantas medicinales, degustación de alimentos y talleres vivenciales.",
+        "sitios": [
+            "Edificio Morelos",
+            "Mercado Benito Juárez",
+            "Iglesia de la Purísima Concepción",
+            "Paseo Escultórico"
+        ]
+    },
+    {
+        "nombre": "Ruta de la Miel San Pablo Oztotepec",
+        "espacio": "Apiario \"La Abejita Contenta\"",
+        "contacto": "55 3133 1488",
+        "estado": "por_activar",
+        "notas": "",
+        "pueblos": [
+            "oztotepec"
+        ],
+        "ubicacion": "Bosque de San Pablo Oztotepec",
+        "dias": "Con cita previa",
+        "horario": "10:00 a 14:00",
+        "costo": "Acceso $40",
+        "descripcion": "Conocerás la organización de las abejas y cómo se produce la miel; serás apicultor por un día, con visita al apiario y caminata en el bosque.",
+        "sitios": [
+            "Edificio Morelos",
+            "Mercado Benito Juárez",
+            "Casa del Adulto Mayor",
+            "Museo Regional \"Altepepialcalli\"",
+            "Paseo Escultórico"
+        ]
+    },
+    {
+        "nombre": "Ruta Las Maravillas de la Tierra",
+        "espacio": "La Era",
+        "contacto": "55 4315 9768",
+        "estado": "por_activar",
+        "notas": "",
+        "pueblos": [
+            "tecomitl"
+        ],
+        "ubicacion": "Ejidos de San Antonio Tecómitl",
+        "dias": "Consultar",
+        "horario": "Consultar",
+        "costo": "Consultar",
+        "descripcion": "",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta de la Miel San Nicolás Tetelco",
+        "espacio": "Apiario Tetelco",
+        "contacto": "55 6203 2814",
+        "estado": "activa",
+        "notas": "Usa botas o botines largos, diurex ancho, sin perfume ni cremas y ropa cómoda.",
+        "pueblos": [],
+        "ubicacion": "Ejidos de San Nicolás Tetelco",
+        "dias": "Todos los días excepto sábado (avisar con 3 días de anticipación)",
+        "horario": "A partir de las 9:00",
+        "costo": "Acceso $30; lavado de overoles $70",
+        "descripcion": "Los apicultores muestran cómo cuidan a las abejas: conversación, visita a dos apiarios y degustación de mieles.",
+        "sitios": [
+            "Edificio Morelos",
+            "Mercado Benito Juárez",
+            "Casa del Adulto Mayor",
+            "Museo Regional \"Altepepialcalli\"",
+            "Paseo Escultórico"
+        ]
+    },
+    {
+        "nombre": "La Casona - Museo Vivo de la Cocina de Milpa Alta",
+        "espacio": "La Casona",
+        "contacto": "55 5862 3150 ext. 1809",
+        "estado": "confirmar",
+        "notas": "Abierto en junio de 2026. Atención a grupos y escuelas por el área de Turismo.",
+        "pueblos": [
+            "villa milpa alta"
+        ],
+        "ubicacion": "Avenida Sonora 5, centro de Villa Milpa Alta",
+        "dias": "Lunes a domingo",
+        "horario": "10:00 a 19:00",
+        "costo": "Entrada gratuita",
+        "descripcion": "Museo interactivo sobre la cocina tradicional: seis salas, talleres, degustaciones y el valor de los saberes de las cocineras tradicionales, la molienda y más.",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta de la Fe",
+        "espacio": "Iglesias del siglo XVI",
+        "contacto": "55 5862 3150 ext. 1809",
+        "estado": "confirmar",
+        "notas": "",
+        "pueblos": [
+            "villa milpa alta",
+            "atocpan"
+        ],
+        "ubicacion": "Villa Milpa Alta y San Pedro Atocpan",
+        "dias": "Consultar",
+        "horario": "Consultar",
+        "costo": "Recorrido del Milpabús gratuito",
+        "descripcion": "Turismo religioso: Templo de la Asunción de María (ex convento franciscano) y Santuario del Señor de las Misericordias, entre otras iglesias del siglo XVI.",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta del Nopal",
+        "espacio": "Plantíos y mercados de nopal",
+        "contacto": "55 5862 3150 ext. 1809",
+        "estado": "confirmar",
+        "notas": "",
+        "pueblos": [],
+        "ubicacion": "Milpa Alta",
+        "dias": "Consultar",
+        "horario": "Consultar",
+        "costo": "Recorrido del Milpabús gratuito",
+        "descripcion": "Plantíos de nopal y mercados donde se vende, con degustación de sus presentaciones.",
+        "sitios": []
+    },
+    {
+        "nombre": "Granja Didáctica Santa Inés",
+        "espacio": "Granja Didáctica Santa Inés",
+        "contacto": "55 5862 3150 ext. 1809",
+        "estado": "confirmar",
+        "notas": "",
+        "pueblos": [
+            "tlacoyucan"
+        ],
+        "ubicacion": "Cerca de San Lorenzo Tlacoyucan",
+        "dias": "Consultar",
+        "horario": "Consultar",
+        "costo": "Consultar",
+        "descripcion": "Convivir con animales, cortar hortalizas y comer un asado regional.",
+        "sitios": []
+    },
+    {
+        "nombre": "Ruta Bike Park",
+        "espacio": "Bike Park",
+        "contacto": "55 5862 3150 ext. 1809",
+        "estado": "confirmar",
+        "notas": "",
+        "pueblos": [
+            "oztotepec"
+        ],
+        "ubicacion": "Cerca de San Pablo Oztotepec",
+        "dias": "Consultar",
+        "horario": "Consultar",
+        "costo": "Consultar",
+        "descripcion": "Parque de ciclismo de montaña.",
+        "sitios": []
+    }
+]

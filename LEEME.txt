@@ -1,0 +1,16 @@
+MILPA VIVA - APP CON CONEXION A LA PAGINA (version completa)
+
+1) SITIO (carpeta "sitio_copiar_a_prot_uno1"): copiar a la raiz de prot_uno1 respetando carpetas
+   api/contenido.php         NUEVO  contenido (pueblos, rutas, hospedaje, avisos) para la app
+   api/lucho.php             NUEVO  Lucho IA a traves del sitio (la clave de Gemini queda en el servidor)
+   api/publicaciones.php     NUEVO  fotos aprobadas de Comunidad para la app
+   includes/config_lucho.php NUEVO  pega ahi tu clave de Gemini en LUCHO_API_KEY (vacia en este zip)
+   datos/rutas_experiencias.php, rutas_destinos.php, rutas_enlaces.php, avisos.php  NUEVOS (rutas turisticas y avisos)
+   Ya deben existir: api/firma.php, api/publicar.php, includes/api_comun.php y APP_CLAVE_API en includes/config_fotos.php.
+
+2) APP (carpeta "MilpaViva"): abrir la carpeta completa en Android Studio, Sync Now, Build > Rebuild Project y Run.
+   Crear/revisar local.properties (no se incluye):
+     milpa.baseUrl=http://IP-DE-TU-PC:8000/      (con diagonal final)
+     milpa.apiKey=la misma clave de APP_CLAVE_API
+   Conexion: app/src/main/java/com/example/milpaviva/data/network/MilpaApi.kt (OkHttp, encabezado X-API-Key).
+   Sin internet la app usa la copia de app/src/main/assets/datos/.

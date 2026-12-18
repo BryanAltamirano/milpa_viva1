@@ -1,0 +1,74 @@
+[
+ {
+  "clave": "villa milpa alta",
+  "nombre": "Villa Milpa Alta",
+  "lat": 19.19276,
+  "lng": -99.02319
+ },
+ {
+  "clave": "tecomitl",
+  "nombre": "San Antonio Tecómitl",
+  "lat": 19.21739,
+  "lng": -98.99357
+ },
+ {
+  "clave": "atocpan",
+  "nombre": "San Pedro Atocpan",
+  "lat": 19.20094,
+  "lng": -99.05102
+ },
+ {
+  "clave": "oztotepec",
+  "nombre": "San Pablo Oztotepec",
+  "lat": 19.18425,
+  "lng": -99.07471
+ },
+ {
+  "clave": "tlacotenco",
+  "nombre": "Santa Ana Tlacotenco",
+  "lat": 19.176,
+  "lng": -98.99767
+ },
+ {
+  "clave": "cuauhtenco",
+  "nombre": "San Salvador Cuauhtenco",
+  "lat": 19.193,
+  "lng": -99.09222
+ },
+ {
+  "clave": "tlacoyucan",
+  "nombre": "San Lorenzo Tlacoyucan",
+  "lat": 19.17621,
+  "lng": -99.03134
+ },
+ {
+  "clave": "ohtenco",
+  "nombre": "San Agustín Ohtenco",
+  "lat": 19.19373,
+  "lng": -99.01232
+ },
+ {
+  "clave": "xicomulco",
+  "nombre": "San Bartolomé Xicomulco",
+  "lat": 19.20628,
+  "lng": -99.06791
+ },
+ {
+  "clave": "tecoxpa",
+  "nombre": "San Francisco Tecoxpa",
+  "lat": 19.19614,
+  "lng": -99.00584
+ },
+ {
+  "clave": "miacatlan",
+  "nombre": "San Jerónimo Miacatlán",
+  "lat": 19.19306,
+  "lng": -99.00773
+ },
+ {
+  "clave": "tepenahuac",
+  "nombre": "San Juan Tepenáhuac",
+  "lat": 19.18714,
+  "lng": -98.99392
+ }
+]

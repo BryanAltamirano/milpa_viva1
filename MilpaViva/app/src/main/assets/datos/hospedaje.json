@@ -1,0 +1,82 @@
+[
+ {
+  "nombre": "Hostal Tu Spacio",
+  "imagen": "tuspacio.png",
+  "descripcion": "Masajes relajantes, baño en temazcal y tratamientos facial y corporales.",
+  "ubicacion": "Calle Tlaxcala #20, Bo. San Mateo, Milpa Alta.",
+  "horario": "Lunes a viernes de 09:00 a 14:00 horas y domingo, con previa cita.",
+  "contacto": "Tel. Fijo (55) 5844 0134 | Cel. 55 1926 4115",
+  "servicios": [
+   {
+    "icono": "fa-solid fa-wifi",
+    "texto": "Wifi"
+   },
+   {
+    "icono": "fa-solid fa-shower",
+    "texto": "Agua Caliente"
+   },
+   {
+    "icono": "fa-solid fa-parking",
+    "texto": "Parking"
+   }
+  ]
+ },
+ {
+  "nombre": "Cabañas Cruz de Piedra",
+  "imagen": "cruzde.jpg",
+  "descripcion": "Acogedoras cabañas, un hostal con habitaciones sencillas o doble y un salón de usos múltiples.",
+  "ubicacion": "Ejidos de San Juan Tepenáhuac, Alcaldía Milpa Alta, CDMX.",
+  "horario": "Todos los días las 24 hrs.",
+  "contacto": "Tel. 55 6593 1496 / Cel. 55 1926 4115",
+  "servicios": [
+   {
+    "icono": "fa-solid fa-paw",
+    "texto": "Mascotas"
+   },
+   {
+    "icono": "fa-solid fa-mug-hot",
+    "texto": "Desayuno"
+   },
+   {
+    "icono": "fa-solid fa-tree",
+    "texto": "Ecoturismo"
+   }
+  ]
+ },
+ {
+  "nombre": "Centro de Educación Ambiental Tepenahuac (CEAT)",
+  "imagen": "ceat.jpg",
+  "descripcion": "Amplio espacio natural para acampar en un ambiente totalmente rodeado de bosques.",
+  "ubicacion": "Ejidos de San Juan Tepenáhuac, Alcaldía Milpa Alta, CDMX.",
+  "horario": "Todos los días las 24 hrs.",
+  "contacto": "Tel. 55 1711 2931",
+  "servicios": [
+   {
+    "icono": "fa-solid fa-tree",
+    "texto": "Ecoturismo"
+   },
+   {
+    "icono": "fa-solid fa-campground",
+    "texto": "Camping"
+   }
+  ]
+ },
+ {
+  "nombre": "La Gran Palapa",
+  "imagen": "gran.jpg",
+  "descripcion": "Hermosa construcción de madera ideal para descanso y convivencia en la zona boscosa.",
+  "ubicacion": "Carretera Xochimilco - Oaxtepec km 28.5, Santa Ana Tlacotenco, Milpa Alta, CDMX.",
+  "horario": "Todos los días",
+  "contacto": "Tel. 55 5844 1157",
+  "servicios": [
+   {
+    "icono": "fa-solid fa-tree",
+    "texto": "Ecoturismo"
+   },
+   {
+    "icono": "fa-solid fa-parking",
+    "texto": "Parking"
+   }
+  ]
+ }
+]

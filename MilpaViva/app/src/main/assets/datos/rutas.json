@@ -1,0 +1,227 @@
+[
+  {
+    "nombre": "Ruta Remembranzas Zapatistas",
+    "icono": "fa-solid fa-hat-cowboy",
+    "descripcion": "Recorre los pasajes históricos de la época zapatista y conoce los sitios emblemáticos de la Revolución en Milpa Alta.",
+    "imagen": "zapatajpg.jpg",
+    "enlaces": [],
+    "destinos": [
+      {
+        "nombre": "Punto de reunión: explanada de la Alcaldía",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Alcaldía Milpa Alta, Villa Milpa Alta, CDMX",
+        "pueblo": "villa milpa alta"
+      },
+      {
+        "nombre": "Quinta Axayopan",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Quinta Axayopan, San Pablo Oztotepec, Milpa Alta, CDMX",
+        "pueblo": "oztotepec"
+      },
+      {
+        "nombre": "Ex Cuartel Zapatista",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Ex Cuartel Zapatista, San Pablo Oztotepec, Milpa Alta, CDMX",
+        "pueblo": "oztotepec"
+      },
+      {
+        "nombre": "Templo del Señor de Chalma",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Templo del Señor de Chalma, Milpa Alta, CDMX",
+        "pueblo": ""
+      }
+    ]
+  },
+  {
+    "nombre": "Ruta Ecológica",
+    "icono": "fa-solid fa-tree",
+    "descripcion": "Disfruta de la flora, la fauna endémica y los paisajes boscosos que rodean nuestras comunidades.",
+    "imagen": "eco.jpg",
+    "enlaces": [],
+    "destinos": [
+      {
+        "nombre": "Punto de reunión: explanada de la Alcaldía",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Alcaldía Milpa Alta, Villa Milpa Alta, CDMX",
+        "pueblo": "villa milpa alta"
+      },
+      {
+        "nombre": "La Gran Palapa",
+        "lat": null,
+        "lng": null,
+        "busqueda": "La Gran Palapa, carretera Xochimilco-Oaxtepec, Milpa Alta, CDMX",
+        "pueblo": ""
+      },
+      {
+        "nombre": "Centro de Educación Ambiental Tepenáhuac (CEAT)",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Centro de Educación Ambiental Tepenáhuac, Milpa Alta, CDMX",
+        "pueblo": "tepenahuac"
+      }
+    ]
+  },
+  {
+    "nombre": "Ruta Ecoturística",
+    "icono": "fa-solid fa-campground",
+    "descripcion": "Actividades al aire libre, campamentos y contacto directo con la naturaleza en un entorno seguro.",
+    "imagen": "ecoturi2.jpg",
+    "enlaces": [],
+    "destinos": [
+      {
+        "nombre": "Punto de reunión: explanada de la Alcaldía",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Alcaldía Milpa Alta, Villa Milpa Alta, CDMX",
+        "pueblo": "villa milpa alta"
+      },
+      {
+        "nombre": "La Gran Palapa",
+        "lat": null,
+        "lng": null,
+        "busqueda": "La Gran Palapa, carretera Xochimilco-Oaxtepec, Milpa Alta, CDMX",
+        "pueblo": ""
+      }
+    ]
+  },
+  {
+    "nombre": "Ruta del Mole",
+    "icono": "fa-solid fa-bowl-food",
+    "descripcion": "Prueba el tradicional mole milpaltense preparado artesanalmente con recetas heredadas por generaciones.",
+    "imagen": "mole.jpg",
+    "enlaces": [],
+    "destinos": [
+      {
+        "nombre": "Punto de reunión: explanada de la Alcaldía",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Alcaldía Milpa Alta, Villa Milpa Alta, CDMX",
+        "pueblo": "villa milpa alta"
+      },
+      {
+        "nombre": "San Pedro Atocpan",
+        "lat": 19.20094,
+        "lng": -99.05102,
+        "busqueda": "",
+        "pueblo": "atocpan"
+      }
+    ]
+  },
+  {
+    "nombre": "Ruta Bebida de los Dioses",
+    "icono": "fa-solid fa-droplet",
+    "descripcion": "Conoce el proceso tradicional del pulque y otras bebidas ancestrales elaboradas en la región.",
+    "imagen": "bebidaD.jpg",
+    "enlaces": [],
+    "destinos": [
+      {
+        "nombre": "Punto de reunión: explanada de la Alcaldía",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Alcaldía Milpa Alta, Villa Milpa Alta, CDMX",
+        "pueblo": "villa milpa alta"
+      },
+      {
+        "nombre": "Magueyal (proceso de raspado de maguey)",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Magueyal, Santa Ana Tlacotenco, Milpa Alta, CDMX",
+        "pueblo": "tlacotenco"
+      },
+      {
+        "nombre": "Mirador San Lorenzo Tlacoyucan",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Mirador San Lorenzo Tlacoyucan, Milpa Alta, CDMX",
+        "pueblo": "tlacoyucan"
+      }
+    ]
+  },
+  {
+    "nombre": "Ruta Vive, siente y ama el oro verde",
+    "icono": "fa-solid fa-leaf",
+    "descripcion": "Adéntrate en los extensos cultivos de nopal, el motor agrícola y económico de Milpa Alta.",
+    "imagen": "rutaViva.jpg",
+    "enlaces": [
+      {
+        "tipo": "ubicacion",
+        "url": "https://www.google.com/maps/place/19%C2%B010'40.2%22N+99%C2%B001'19.1%22W/@19.177844,-99.021979,17z/data=!3m1!4b1!4m6!3m5!1s0!7e2!8m2!3d19.1778441!4d-99.0219788"
+      },
+      {
+        "tipo": "facebook",
+        "url": "https://www.facebook.com/pages/Tepehualli/1759329804097509?ti=as"
+      },
+      {
+        "tipo": "video",
+        "url": "https://www.youtube.com/watch?v=AaWE6f7ALiw&feature=youtu.be"
+      }
+    ],
+    "destinos": [
+      {
+        "nombre": "Mirador Tepehualli",
+        "lat": 19.1778441,
+        "lng": -99.0219788,
+        "busqueda": "",
+        "pueblo": "tlacoyucan"
+      }
+    ]
+  },
+  {
+    "nombre": "Ruta Colorea tu vida naturalmente",
+    "icono": "fa-solid fa-seedling",
+    "descripcion": "Descubre el uso de plantas tintóreas y pigmentos naturales utilizados en el arte tradicional.",
+    "imagen": "colorea.jpg",
+    "enlaces": [
+      {
+        "tipo": "facebook",
+        "url": "https://www.facebook.com/Jard%C3%ADn-Alondra-100968332389093/?ti=as"
+      },
+      {
+        "tipo": "video",
+        "url": "https://www.facebook.com/1680944368/posts/10218125851012704/?sfnsn=scwspwa"
+      }
+    ],
+    "destinos": [
+      {
+        "nombre": "Jardín Alondra",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Jardín Alondra, Av. Santa Ana 26, San Jerónimo Miacatlán, Milpa Alta, CDMX",
+        "pueblo": "miacatlan"
+      }
+    ]
+  },
+  {
+    "nombre": "Ruta Diversión e Integración Familiar",
+    "icono": "fa-solid fa-people-roof",
+    "descripcion": "Espacios, talleres y dinámicas recreativas diseñadas para disfrutarse en compañía de toda la familia.",
+    "imagen": "familia.jpg",
+    "enlaces": [
+      {
+        "tipo": "facebook",
+        "url": "https://www.facebook.com/La-Caba%C3%B1a-105568361962909/?ti=as"
+      }
+    ],
+    "destinos": [
+      {
+        "nombre": "Punto de reunión: explanada de la Alcaldía",
+        "lat": null,
+        "lng": null,
+        "busqueda": "Alcaldía Milpa Alta, Villa Milpa Alta, CDMX",
+        "pueblo": "villa milpa alta"
+      },
+      {
+        "nombre": "Centro recreativo \"La Cabaña\"",
+        "lat": null,
+        "lng": null,
+        "busqueda": "La Cabaña, Prolongación Guerrero Sur 500, San Pablo Oztotepec, Milpa Alta, CDMX",
+        "pueblo": "oztotepec"
+      }
+    ]
+  }
+]

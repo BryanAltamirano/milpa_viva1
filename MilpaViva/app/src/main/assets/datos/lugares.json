@@ -1,0 +1,297 @@
+[
+ {
+  "pueblo": "atocpan",
+  "tipo": "restaurante",
+  "nombre": "Restaurante La Ruta del Sabor San Pedro Atocpan",
+  "lat": null,
+  "lng": null,
+  "direccion": "San Pedro Atocpan",
+  "dias": "Viernes, sábados y domingos",
+  "horario": "10:00 a 14:00",
+  "costos": "Mole verde o rojo con pierna o muslo $170; menú tradicional $230; enchiladas de mole $200. Los paquetes no incluyen bebidas.",
+  "contacto": "55 6453 9535",
+  "ruta": "Del Mole",
+  "detalle": "Incluye la vivencia de la molienda del mole.",
+  "fuente": "Prestadores turísticos certificados"
+ },
+ {
+  "pueblo": "miacatlan",
+  "tipo": "restaurante",
+  "nombre": "11:11 Jardín, Restaurante y Café",
+  "lat": null,
+  "lng": null,
+  "direccion": "Niños Héroes 15, San Jerónimo Miacatlán, CP 12600",
+  "horario": "Con reservación previa",
+  "costos": "Acceso $100; desayuno o almuerzo $300 por persona (incluye plática y música ambiental), pago anticipado.",
+  "contacto": "55 2696 2219",
+  "ruta": "11.11",
+  "detalle": "Grupos de mínimo 30 personas.",
+  "fuente": "Prestadores turísticos certificados"
+ },
+ {
+  "pueblo": "villa milpa alta",
+  "tipo": "restaurante",
+  "nombre": "Starlook Coffee",
+  "lat": null,
+  "lng": null,
+  "direccion": "Av. Toluca Sur 21, Barrio La Concha, Villa Milpa Alta",
+  "dias": "Todos los días excepto lunes (agendar con 1 día de anticipación)",
+  "costos": "Acceso general $280; adultos mayores con INAPAM $250.",
+  "contacto": "55 4028 5426",
+  "ruta": "Holística",
+  "detalle": "Mínimo 5 personas para agendar.",
+  "fuente": "Prestadores turísticos certificados"
+ },
+ {
+  "pueblo": "villa milpa alta",
+  "tipo": "capilla",
+  "nombre": "Capilla de la Santa Cruz",
+  "lat": 19.19365,
+  "lng": -99.02152,
+  "direccion": "Tabasco Pte. 1776, Barrio Santa Cruz, Villa Milpa Alta, C.P. 12000, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "villa milpa alta",
+  "tipo": "capilla",
+  "nombre": "Capilla de San Mateo Apóstol",
+  "lat": 19.19086,
+  "lng": -99.02791,
+  "direccion": "Tlaxcala Sur, Barrio San Mateo, Villa Milpa Alta, C.P. 12000, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "villa milpa alta",
+  "tipo": "capilla",
+  "nombre": "Capilla de Nuestra Señora de los Ángeles",
+  "lat": 19.19057,
+  "lng": -99.02229,
+  "direccion": "Tamaulipas Sur 19-34, Barrio Los Ángeles, Villa Milpa Alta, C.P. 12000, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "villa milpa alta",
+  "tipo": "capilla",
+  "nombre": "Capilla de Santa Martha",
+  "lat": 19.19452,
+  "lng": -99.02362,
+  "direccion": "Av. México Nte., Barrio Santa Martha, Villa Milpa Alta, C.P. 12000, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "villa milpa alta",
+  "tipo": "capilla",
+  "nombre": "Capilla de Nuestra Señora de la Luz",
+  "lat": 19.18718,
+  "lng": -99.02543,
+  "direccion": "Avenida Principal, Barrio La Luz, Villa Milpa Alta, C.P. 12000, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "oztotepec",
+  "tipo": "iglesia",
+  "nombre": "Parroquia de San Pablo Apóstol",
+  "lat": 19.18748,
+  "lng": -99.07324,
+  "direccion": "Cda. Emiliano Zapata 2, San Pablo Oztotepec, San Miguel, C.P. 12400, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "oztotepec",
+  "tipo": "iglesia",
+  "nombre": "Santuario de Señor de Chalmita",
+  "lat": 19.184,
+  "lng": -99.07197,
+  "direccion": "Gólgota 6, San Pablo Oztotepec, San Juan, C.P. 12410, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "oztotepec",
+  "tipo": "capilla",
+  "nombre": "Capilla de San Miguel",
+  "lat": 19.18864,
+  "lng": -99.07811,
+  "direccion": "Av. Fabián Flores Ote. 201, San Pablo Oztotepec, San Miguel, C.P. 12400, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "atocpan",
+  "tipo": "iglesia",
+  "nombre": "Parroquia de San Pedro Apóstol de Atocpan",
+  "lat": 19.20155,
+  "lng": -99.04861,
+  "direccion": "Francisco I. Madero, San Pedro Atocpan, Panchimalco, C.P. 12200, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "atocpan",
+  "tipo": "iglesia",
+  "nombre": "Santuario del Señor de las Misericordias",
+  "lat": 19.20237,
+  "lng": -99.04501,
+  "direccion": "San Pedro Atocpan, Panchimalco, C.P. 12200, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "atocpan",
+  "tipo": "capilla",
+  "nombre": "Capilla de San Martín",
+  "lat": 19.2026,
+  "lng": -99.04691,
+  "direccion": "Esquina con Avenida Tlaloc, Av. Miguel Hidalgo, San Pedro Atocpan, Nushtla, C.P. 12200, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "atocpan",
+  "tipo": "capilla",
+  "nombre": "Capilla de La Guadalupita",
+  "lat": 19.20135,
+  "lng": -99.05365,
+  "direccion": "Cjon. Xolotl 11, San Pedro Atocpan, Ocotitla, C.P. 12200, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "tlacotenco",
+  "tipo": "iglesia",
+  "nombre": "Parroquia de Santa Ana Tlacotenco",
+  "lat": 19.17602,
+  "lng": -98.99754,
+  "direccion": "Benito Juárez, Santa Ana Tlacotenco, San José, C.P. 12900, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "tlacotenco",
+  "tipo": "capilla",
+  "nombre": "Capilla Barrio San Miguel",
+  "lat": 19.175,
+  "lng": -98.99938,
+  "direccion": "Guadalupe Victoria 33, Santa Ana Tlacotenco, San Miguel, C.P. 12930, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "tlacotenco",
+  "tipo": "capilla",
+  "nombre": "Capilla de San Marcos",
+  "lat": 19.17351,
+  "lng": -98.99675,
+  "direccion": "Corriente de Oro 4A, Santa Ana Tlacotenco, San Marcos, C.P. 12920, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "tlacotenco",
+  "tipo": "capilla",
+  "nombre": "Capilla Del Barrio De San Jose",
+  "lat": 19.17736,
+  "lng": -99.00005,
+  "direccion": "C. Francisco Villa Pte. 83, Santa Ana Tlacotenco, San José, C.P. 12940, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "miacatlan",
+  "tipo": "capilla",
+  "nombre": "Capilla de San Jerónimo Miacatlán",
+  "lat": 19.193,
+  "lng": -99.00796,
+  "direccion": "Av. Simón Bolívar, San Jerónimo Miacatlán, C.P. 12600, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "tecoxpa",
+  "tipo": "iglesia",
+  "nombre": "Parroquia de San Francisco de Asís Tecoxpa",
+  "lat": 19.19623,
+  "lng": -99.00604,
+  "direccion": "Miguel Hidalgo, San Francisco Tecoxpa, C.P. 12700, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "tecoxpa",
+  "tipo": "capilla",
+  "nombre": "Capilla de San Miguel",
+  "lat": 19.20099,
+  "lng": -99.00751,
+  "direccion": "Blvd. José López Portillo 3, San Francisco Tecoxpa, C.P. 12700, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "tepenahuac",
+  "tipo": "iglesia",
+  "nombre": "Templo de San Juan Bautista Tepenahuac",
+  "lat": 19.18736,
+  "lng": -98.99404,
+  "direccion": "Guadalupe, San Juan Tepenahuac, C.P. 12800, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "ohtenco",
+  "tipo": "iglesia",
+  "nombre": "Parroquia de San Agustín Ohtenco",
+  "lat": 19.19319,
+  "lng": -99.01255,
+  "direccion": "Av. Mariano Matamoros, San Agustín Ohtenco, C.P. 12080, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "xicomulco",
+  "tipo": "capilla",
+  "nombre": "Capilla de San Bartolomé Apóstol de Xicomulco",
+  "lat": 19.20656,
+  "lng": -99.06827,
+  "direccion": "Miguel Hidalgo, San Bartolomé Xicomulco, C.P. 12250, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "xicomulco",
+  "tipo": "capilla",
+  "nombre": "Capilla del señor de la cruz",
+  "lat": 19.2099,
+  "lng": -99.06702,
+  "direccion": "Av. Francisco I. Madero Nte. 236, San Bartolomé Xicomulco, C.P. 12250, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "xicomulco",
+  "tipo": "capilla",
+  "nombre": "Capilla de la santísima virgen de Guadalupe",
+  "lat": 19.20656,
+  "lng": -99.06827,
+  "direccion": "Miguel Hidalgo 9, San Bartolomé Xicomulco, C.P. 12250, Ciudad de México.",
+  "fuente": "Listado de iglesias y capillas de la alcaldía"
+ },
+ {
+  "pueblo": "tecomitl",
+  "tipo": "iglesia",
+  "nombre": "Parroquia de San Antonio de Padua",
+  "lat": 19.22383,
+  "lng": -99.00283,
+  "direccion": "Plaza de la Constitución s/n, San Antonio Tecómitl, C.P. 12100, Ciudad de México.",
+  "fuente": "Registro del sitio"
+ },
+ {
+  "pueblo": "cuauhtenco",
+  "tipo": "iglesia",
+  "nombre": "Parroquia de San Salvador",
+  "lat": 19.19199,
+  "lng": -99.09023,
+  "direccion": "Plaza Cívica / Av. Central, San Salvador Cuauhtenco, C.P. 12300, Ciudad de México.",
+  "fuente": "Registro del sitio"
+ },
+ {
+  "pueblo": "tlacoyucan",
+  "tipo": "iglesia",
+  "nombre": "Parroquia de San Lorenzo Mártir",
+  "lat": 19.17631,
+  "lng": -99.03171,
+  "direccion": "Plaza Principal / Av. Hidalgo, San Lorenzo Tlacoyucan, C.P. 12500, Ciudad de México.",
+  "fuente": "Registro del sitio"
+ },
+ {
+  "pueblo": "tlacoyucan",
+  "tipo": "capilla",
+  "nombre": "Capilla de la Santa Cruz",
+  "lat": 19.17887,
+  "lng": -99.03377,
+  "direccion": "778 Prol. las Cruces, San Lorenzo Tlacoyucan, Ciudad de México.",
+  "fuente": "Registro del sitio"
+ }
+]
